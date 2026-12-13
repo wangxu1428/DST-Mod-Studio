@@ -1,21 +1,29 @@
-MIT License
+DST-Mod-Studio — Non-Commercial Source-Available License (All Commercial Rights Reserved)
+Copyright (c) 2026 Hakimi Tech Lab (wangxu1428). All Rights Reserved.
+Official Repository: https://github.com/wangxu1428/DST-Mod-Studio
 
-Copyright (c) 2026 DST Mod Studio Contributors
+================================================================================
+1. GRANT OF FREE PERSONAL & NON-COMMERCIAL USE
+================================================================================
+Permission is hereby granted, free of charge, to any individual or non-profit
+community to use, study, and run this software solely for personal, educational,
+or non-commercial Don't Starve Together modding purposes.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+================================================================================
+2. STRICT PROHIBITIONS (ALL COMMERCIAL USE & REBRANDING PROHIBITED)
+================================================================================
+Without prior explicit written authorization from the Copyright Holder, you may
+NOT:
+  (a) Use this software or any derivative work for any commercial purpose,
+      including selling, renting, paid mod creation services, paid courses/packs,
+      or commercial SaaS/tooling integration.
+  (b) Remove, obscure, or alter any copyright notice, license text, or author
+      attribution ("Hakimi Tech Lab" / "wangxu1428").
+  (c) Rebrand, repackage, or redistribute modified copies as your own product.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+================================================================================
+3. DISCLAIMER & NO SUPPORT FOR UNOFFICIAL FORKS
+================================================================================
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR
+PROVIDES ZERO TECHNICAL SUPPORT AND ACCEPTS ZERO LIABILITY FOR UNOFFICIAL OR
+THIRD-PARTY MODIFIED COPIES.

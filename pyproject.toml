@@ -7,7 +7,7 @@ name = "dst-mod-studio"
 version = "0.1.0"
 description = "Offline-first toolkit for developing and validating Don't Starve Together mods."
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "Non-Commercial (All Commercial Rights Reserved)" }
 requires-python = ">=3.10"
 dependencies = ["lupa>=2.0"]
 

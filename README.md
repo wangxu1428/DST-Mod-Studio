@@ -4,7 +4,7 @@
 
 一套给 Don't Starve Together (DST) Mod 开发用的 Python 工具箱，专为 AI 写饥荒 Mod 设计：模板起步、积木拼功能、一份 JSON 批量出物品，饥荒专服自动测试，最后一条命令走 Steam 创意工坊发布。不会写代码也能用，任意 AI（包括小模型）都能接。
 
-![DST](https://img.shields.io/badge/Don't%20Starve%20Together-Mod-8B4513) ![Lua](https://img.shields.io/badge/Lua-5.1-2C2D72) ![Python](https://img.shields.io/badge/Python-3-3776AB) ![License](https://img.shields.io/badge/license-MIT-green)
+![DST](https://img.shields.io/badge/Don't%20Starve%20Together-Mod-8B4513) ![Lua](https://img.shields.io/badge/Lua-5.1-2C2D72) ![Python](https://img.shields.io/badge/Python-3-3776AB) ![License](https://img.shields.io/badge/license-Non--Commercial-orange)
 
 ## 一句话发给 AI 开工
 
@@ -131,6 +131,9 @@ python -m pip install -r requirements.txt
 
 只用于原创内容和官方允许的 Mod API。不伪造官方皮肤、不改受限官方资源、不绕过所有权检查；游戏本体文件只读不改。
 
-## License
+## License / 许可证
 
-[MIT](./LICENSE)
+本项目遵循 **[Non-Commercial Source-Available License（非商用开源/保留所有商业权利）](./LICENSE)**：
+- 个人学习与非商业饥荒 Mod 开发永久免费使用；
+- **严禁一切形式的商业用途、付费打包/代工集成、去署名换皮及未经授权的魔改再分发**；
+- 非官方魔改版本引发的问题，原作者不提供技术支持。
