@@ -6,6 +6,8 @@
 
 ![DST](https://img.shields.io/badge/Don't%20Starve%20Together-Mod-8B4513) ![Lua](https://img.shields.io/badge/Lua-5.1-2C2D72) ![Python](https://img.shields.io/badge/Python-3-3776AB) ![License](https://img.shields.io/badge/license-Non--Commercial-orange)
 
+> **快速导航**：[新手教程](./BEGINNER_GUIDE.md) · [技能路由目录](./SKILL-CATALOG.md) · [避坑清单](./BATTLE_TESTED_PITFALLS.md) · [弱模型护栏](./WEAK_MODEL_GUARDRAILS.md) · [演进路线](./ROADMAP.md) · [Wave 1.5 基线报告](./docs/WAVE1_5_BASELINE_REPORT.md) · [v0.1.0 发布说明](./docs/RELEASE_NOTES_v0.1.0.md) · [非商用协议](./LICENSE)
+
 ## 一句话发给 AI 开工
 
 ```text
@@ -48,9 +50,9 @@ python -m pip install -r requirements.txt
 
 ## Wave 3.1 闭卷实测基准参考
 
-`runs/wave3_1_eval/sol_exam_ledger.json` 记录候选模型 `gpt-6.2-sol` 的闭卷运行，`repo_sample_exposed: false`；总消耗 18,121 Tokens（输入 5,793、输出 12,328），串行 3 轮、5 次 LLM 调用。账本记录真实 Prefab 无头专服 Smoke 为 17/17 全绿，服务器 Scenario 没有 Lua 报错；本地 Steam `client-live` 真机验收通过。原始账本和独立审查意见可在 [`runs/wave3_1_eval/`](./runs/wave3_1_eval/) 查看。
+`runs/wave3_1_eval/sol_exam_ledger.json` 记录候选模型 `gpt-6.2-sol` 的闭卷运行，`repo_sample_exposed: false`；总消耗 18,121 Tokens（输入 5,793、输出 12,328），串行 3 轮、5 次 LLM 调用。账本记录真实 Prefab 无头专服 Smoke 为 17/17 全绿，服务器 Scenario 没有 Lua 报错；本地 Steam `client-live` 真机验收通过。原始闭卷账本归档于本地评估目录 `runs/wave3_1_eval/`（属本地大体积运行产物，未纳入 Git 仓库跟踪）；已随仓发布的机器可读实测基线见 [`runs/wave1_5_baseline.json`](./runs/wave1_5_baseline.json) 与 [`docs/WAVE1_5_BASELINE_REPORT.md`](./docs/WAVE1_5_BASELINE_REPORT.md)。
 
-审查文件 [`astra_examiner_verdict.md`](./runs/wave3_1_eval/astra_examiner_verdict.md) 给出 `CONDITIONAL_PASS`：功能、服务端 RPC、17/17 prefab smoke 与可观察的 BuffHud netvar 跳变有证据支持，但账本 `feature_fill.metrics.slots_retried: 0` 与 `local_retry_triggers: 1` 及第 5 次 `server_local_retry` 调用存在未解释的不一致，因此不能据此宣称无条件 PASS。
+独立审查记录（本地 `runs/wave3_1_eval/astra_examiner_verdict.md`）给出 `CONDITIONAL_PASS`：功能、服务端 RPC、17/17 prefab smoke 与可观察的 BuffHud netvar 跳变有证据支持，但账本 `feature_fill.metrics.slots_retried: 0` 与 `local_retry_triggers: 1` 及第 5 次 `server_local_retry` 调用存在未解释的不一致，因此不能据此宣称无条件 PASS。
 
 ## 内容一览
 

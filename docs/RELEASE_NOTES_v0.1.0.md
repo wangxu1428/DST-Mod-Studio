@@ -26,4 +26,4 @@ Lua 5.1 语法解析和离线客户端沙箱依赖 `lupa>=2.0`。离线安装需
 
 ## 发布参考
 
-Wave 3.1 闭卷实测及其 `CONDITIONAL_PASS` 审查说明见 [`runs/wave3_1_eval/`](../runs/wave3_1_eval/)。该审查指出账本中 `slots_retried: 0` 与一次本地重试及第 5 次调用之间仍有未解释的不一致。
+Wave 3.1 闭卷实测及其 `CONDITIONAL_PASS` 审查说明归档于本地评测目录 `runs/wave3_1_eval/`（未随 Git 提交）；随仓跟踪的基线报告与机器可读数据见 [`WAVE1_5_BASELINE_REPORT.md`](./WAVE1_5_BASELINE_REPORT.md) 与 [`runs/wave1_5_baseline.json`](../runs/wave1_5_baseline.json)。该审查指出账本中 `slots_retried: 0` 与一次本地重试及第 5 次调用之间仍有未解释的不一致。

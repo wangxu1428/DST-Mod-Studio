@@ -2,8 +2,8 @@
 
 - **Generated At**: `2026-12-10T20:06:37+08:00`
 - **Baseline Anchor**: `v4.2.0` (`commit 57751df`) + Wave 1 / Wave 1.5 workspace hardening
-- **Machine-Readable Artifact**: `runs/wave1_5_baseline.json`
-- **Telemetry Archive**: `runs/wave1_5_telemetry/run_*/telemetry.json`
+- **Machine-Readable Artifact**: [`runs/wave1_5_baseline.json`](../runs/wave1_5_baseline.json)
+- **Telemetry Archive**: `runs/wave1_5_telemetry/run_*/telemetry.json` *(local untracked run telemetry)*
 - **Policy**: Measured local runtime numbers and unmeasured LLM metrics are strictly separated. Zero token counts are estimated or fabricated.
 
 ---
@@ -23,8 +23,8 @@ Three synthetic failure fixtures were executed against `dst_lint.py --strict`, `
 
 ## 2. Local Headless Dedicated Server: Split vs Merged (`MEASURED`)
 
-- **Server Binary**: `D:\steam\steamapps\common\Don't Starve Together\bin64\dontstarve_dedicated_server_nullrenderer_x64.exe` (discovered via `dst_locator`)
-- **Benchmark Mod**: `C:\Users\Administrator\.gemini\antigravity\scratch\studio-pro-overhaul` (17 prefabs, custom crafting station, container, Buff HUD, `tests/server_scenario.lua`)
+- **Server Binary**: `<DST_INSTALL>/bin64/dontstarve_dedicated_server_nullrenderer_x64.exe` (discovered via `dst_locator`)
+- **Benchmark Mod**: `<LOCAL_WORKSPACE>/studio-pro-overhaul` (17 prefabs, custom crafting station, container, Buff HUD, `tests/server_scenario.lua`)
 - **Post-Run Residue Check**: `leftover_temp_mods = []` (0 `__dst_qa_*` folders in game `mods/`)
 
 | Execution Path | `headless_server_boots` | `gui_client_boots` | Outcome | Wall Time (ms) | Raw Report Bytes | Envelope Bytes | Compression Ratio |
