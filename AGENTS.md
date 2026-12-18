@@ -1,9 +1,9 @@
 # DST Mod Studio — Universal AI Agent Entrypoint
 
-Use the unified 24-command CLI from the repository root:
-`python dst.py <create|bricks|add|plan|scan-needs|pack-content|cross-audit|scenario|atlas|scml|client-live|graph|assets|tex|native|lint|client-test|doctor|radar|test|pack|publish|studio|bench> [options]`
+Use the unified 27-command CLI from the repository root:
+`python dst.py <create|bricks|add|plan|scan-needs|pack-content|cross-audit|scenario|atlas|scml|client-live|graph|assets|tex|native|lint|client-test|doctor|radar|test|pack|publish|studio|bench|compile-spec|transact|verify-gate> [options]`
 
-Self-contained, zero-dependency Python toolchain, **10 templates**, **25 composable capability bricks**, bulk content-pack compiler, cross-file contract auditor, multi-icon atlas/.scml asset generators, playbooks, and 10 domain skills for **Don't Starve Together (DST)** mod development; works with any LLM, including small models.
+Self-contained Python toolchain (one core dependency, `lupa>=2.0`, for Lua 5.1 parsing; see README), **10 templates**, **25 composable capability bricks**, bulk content-pack compiler, cross-file contract auditor, multi-icon atlas/.scml asset generators, playbooks, and 10 domain skills for **Don't Starve Together (DST)** mod development; works with any LLM, including small models.
 
 ## Weak-Model Fast Routing (Target <= 1500 tokens on turn 1)
 1. **Plan & compose, don't freehand**: run `python dst.py plan "<idea>" --json` to pick a template and bricks, then `python dst.py create --template <tpl> --mod-id <id> --out <MOD_DIR> --lint` and `python dst.py add <MOD_DIR> <brick_id>... --json`. Or pick 1 Playbook from `SKILL-CATALOG.md` (`playbooks/0X-*.md`).
@@ -16,3 +16,4 @@ Self-contained, zero-dependency Python toolchain, **10 templates**, **25 composa
 2. **Separate client and server code**: shared initialization -> `SetPristine()` -> `if not TheWorld.ismastersim then return inst end` -> server components. Keep recipes, container layouts, and `AddReplicableComponent` on both sides.
 3. **Load skills on demand**: read only 1–2 `skills/<skill>/SKILL.md` files; consult `references/` only when an API contract is unclear. Never bulk-load skills.
 4. **Compliance & safety boundary**: create original mod-owned content and use legitimate Mod API extensions only. Never forge official skin entitlements, tamper with restricted vanilla skin builds, or bypass ownership checks. Never run live `publish --confirm-publish` or modify game `bin64/` files without explicit user confirmation.
+

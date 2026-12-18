@@ -47,10 +47,10 @@
   },
   "dedicated_server_benchmark": {
     "status": "MEASURED",
-    "server_binary": "D:\\steam\\steamapps\\common\\Don't Starve Together\\bin64\\dontstarve_dedicated_server_nullrenderer_x64.exe",
+    "server_binary": "<STEAM_LIBRARY>\\steamapps\\common\\Don't Starve Together\\bin64\\dontstarve_dedicated_server_nullrenderer_x64.exe",
     "discovery_method": "dst_locator",
-    "benchmark_mod": "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\studio-pro-overhaul",
-    "scenario_path": "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\studio-pro-overhaul\\tests\\server_scenario.lua",
+    "benchmark_mod": "<WORKSPACE>\\studio-pro-overhaul",
+    "scenario_path": "<WORKSPACE>\\studio-pro-overhaul\\tests\\server_scenario.lua",
     "split_path": {
       "headless_server_boots": 2,
       "smoke_status": "FAIL",
@@ -88,3 +88,4 @@
     "fixed_benchmark_spec_id": "dst-studio-15item-station-container-buffhud-v1"
   }
 }
+

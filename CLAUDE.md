@@ -1,7 +1,7 @@
 # DST Mod Studio — Claude Code Entrypoint
 
-Unified 24-command CLI (run from the repository root):
-`python dst.py <create|bricks|add|plan|scan-needs|pack-content|cross-audit|scenario|atlas|scml|client-live|graph|assets|tex|native|lint|client-test|doctor|radar|test|pack|publish|studio|bench> [options]`
+Unified 27-command CLI (run from the repository root):
+`python dst.py <create|bricks|add|plan|scan-needs|pack-content|cross-audit|scenario|atlas|scml|client-live|graph|assets|tex|native|lint|client-test|doctor|radar|test|pack|publish|studio|bench|compile-spec|transact|verify-gate> [options]`
 
 Read `AGENTS.md` for global operating rules and `SKILL-CATALOG.md` to route work to the smallest relevant playbook or `skills/<skill>/SKILL.md`.
 
@@ -20,3 +20,4 @@ Examples:
 - Local Web Studio & offline benchmark: `python dst.py studio` & `python dst.py bench --mock --markdown`
 
 Core rules: keep vanilla files read-only; verify APIs against the local source graph; preserve client/server separation; edit generated `TODO_EDIT_HERE` slots; create only original content using legitimate Mod APIs; never trigger live Workshop uploads or touch game binaries without explicit user approval. Report `PASS`, `FAIL`, or `UNKNOWN` strictly from actual execution.
+
