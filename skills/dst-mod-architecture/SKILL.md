@@ -30,6 +30,7 @@ description: 《饥荒联机版》（DST）Mod 项目脚手架、Lua 5.1 运行�
 ## 核心不变量
 
 - **`modinfo.lua` 零标准库假设**：其环境是无元表裸表，仅含 `folder_name`、`locale`、`ChooseTranslationTable`；严禁调用 `ipairs`/`pairs`/`table.*`/`math.*`/`tostring`/`require`。
+- **本地部署直指 `MODS_ROOT`**：客户端与专服扫描的本地 `MODS_ROOT` 位于游戏安装目录 `mods/`（而非用户文档目录）；部署产物必须包含完整 `modinfo.lua` 与 `modmain.lua`，避免客户端模组菜单不可见或 `modrequire` 链路断裂。
 - **严禁裸读未声明全局触发 `__STRICT`**：探测可选全局或跨 Mod 符号一律用 `rawget(GLOBAL, "X")`（入口内）或 `rawget(_G, "X")`（模块内）。
 - **绝不吞参或吞返回值**：所有函数 Hook 必须携带 `...` 并完整返回原函数返回值，避免游戏更新追加尾参或其他 Mod 链式 Hook 静默失效。
 - **所有命名带稳定 Mod 前缀**：Prefab、Component、Replica、Action、SG State、netvar、RPC namespace 均加唯一前缀，防止与原版或其他 Mod 冲突。

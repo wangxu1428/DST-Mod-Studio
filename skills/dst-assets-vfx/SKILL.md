@@ -24,6 +24,7 @@ description: 制作与审计《饥荒联机版》（DST）美术、动画、特�
    - **人物拆件**：以用户三视图决定全部外观，原版角色仅作 symbol/尺寸/pivot 位置参考（严禁把原版人物图作为生图画面参考）；头部一律**不带脖子**，关节遮挡处外延 10%–15% 防露洞。
    - **SCML 动作**：只编辑可维护的源 SCML（不二次修改反编译烘焙 SCML）；落地物/建筑/FX 的世界原点必须落在**主体与地面实际接触线**，不按画布底边或 alpha 最低点机械设 pivot。
    - **UI 图集**：在 `modmain.lua` 顶层注册 `RegisterInventoryItemAtlas(atlas, "<img>.tex")`（避开未注册回退被缓存的坑），同时声明 `Asset("ATLAS", ...)` 与 `Asset("IMAGE", ...)`。
+   - **像素风精灵与多阶段点阵 VFX**：外部像素精灵缩放统一采用近邻插值（Nearest-Neighbor）并居中画布保留硬边，禁止双线性糊边；多阶段发射/爆裂点阵粒子 FX 必须严格绑定生命周期，在拥有者移除或中断时完整回收。
 3. **官方工具编译（禁止伪造二进制）**：使用 DST Mod Tools 编译 SCML、TEX/XML 与 `.ksh`（`ShaderCompiler.exe -little <name> <vs> <ps> <out.ksh> -oglsl`）；工具不可用时如实报告阻塞，严禁手改二进制容器。
 4. **自动化资产审计**：运行 `scripts/dst_asset_audit.py <MOD_DIR> --json`，自动核查 SCML 的 folder/file 引用、PNG 尺寸与透明通道、路径安全、XML/TEX 对应关系及大小写一致性。
 5. **表现与联机隔离校验**：确认 FX/音效/相机不承担权威伤害判定、不因客主机预测重复触发、拥有者移除或返回主菜单时彻底清理。

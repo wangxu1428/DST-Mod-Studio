@@ -16,8 +16,8 @@ description: 执行《饥荒联机版》（DST）Mod 全链路质量保障与验
 
 ## 标准工作流（证据闭环）
 
-1. **静态预检（零启动成本）**：
-   - 运行 `scripts/dst_lint.py <MOD_DIR> --json` 检查 Lua 5.1 语法、组件/Replica 方法声明（精准识别“主组件有、Replica 无”等跨端误用）与联机同步高危反模式。
+1. **静态预检（零启动成本，Fail-Closed）**：
+   - 运行 `scripts/dst_lint.py <MOD_DIR> --json` 检查 Lua 5.1 语法、组件/Replica 方法声明（精准识别“主组件有、Replica 无”等跨端误用）与联机同步高危反模式；若本机缺少 `lupa`/`luac` 解析器，必须按 fail-closed 报错或统一退出为 `UNKNOWN`，严禁静默放行。
    - 若 Mod 含 `anim/`、`images/` 或 `.scml`，同步运行 `scripts/dst_asset_audit.py <MOD_DIR> --json`。
 2. **只读深度审查（按需调用 `dst-mod-reviewer`）**：
    - 大改或合入前派发只读子代理 `dst-mod-reviewer`，联合 `scripts/dst_graph.py` 交叉核对原版契约，输出 `P0/P1/P2` 缺陷单（精确文件与行号、触发场景、根因、最小修复建议）。
@@ -25,7 +25,8 @@ description: 执行《饥荒联机版》（DST）Mod 全链路质量保障与验
    - 运行 `scripts/dst_test_runner.py <MOD_DIR> --json`（或派发 `dst-mod-tester`），在隔离集群/端口中启动本机无头专用服务器，验证 Mod 加载零 `LUA ERROR`。
    - 遇到报错时，**只以第一条有效错误及其完整 Lua 堆栈作为根因**，严禁被后续连锁 `nil` 干扰，也禁止仅在报错行打 `if x ~= nil` 创可贴掩盖状态损坏。
 4. **性能剖析与优化（卡顿/高负载场景）**：
-   - 先固定可复现负载场景（玩家数、天数、实体数）并用 `profiler.lua`/`perfutil.lua` 或限流计时测量基线，再按「算法/事件替代轮询 → 降频/标签过滤/平方距离 → 消除每帧 table/闭包分配」顺序优化，同口径复测对比前后数据。
+   - **分母对齐与交替 A/B**：先固定可复现负载场景（玩家数、天数、实体数）并核对顶层 `Update/tick` 分解，严禁把子阶段占比当成整 tick 占比；前后对比须同窗口交替运行（`N>=3` 取中位数与 `min/max`）并留存补丁生效日志，防止后台环境抖动（`±30%`）制造假收益。
+   - **优化顺序与防缓存反噬**：按「算法/事件替代轮询 → 降频/标签过滤/平方距离 → 消除每帧 table/闭包分配」推进；热路径自建缓存的校验成本必须 `<<` 省下的开销（如 `BehaviourTree` 优化前必先解包 `scripts.zip` 核实原版不变量，优先 `O(1)` 引用判断，禁止每 tick 全树扫描反噬）。
 5. **诚实出具验收单**：逐项标明 `PASS / FAIL / UNKNOWN`，明确区分「静态通过」「无头专服通过」与「仍需真实客户端/多人手测项（UI 观感、预测手感、音效）」。
 
 ## 核心不变量
@@ -44,10 +45,13 @@ python <PLUGIN_DIR>/scripts/dst_lint.py <MOD_DIR> --json
 # 2. 隔离无头专用服务器加载回归与首错堆栈提取
 python <PLUGIN_DIR>/scripts/dst_test_runner.py <MOD_DIR> --json
 
-# 3. 资产与 SCML 完整性审计（含美术/动画改动时）
+# 3. 隔离 Steam 客户端实机验收（需要真实渲染/UI/资产验证时）
+python <PLUGIN_DIR>/scripts/dst_client_live.py <MOD_DIR> --json
+
+# 4. 资产与 SCML 完整性审计（含美术/动画改动时）
 python <PLUGIN_DIR>/scripts/dst_asset_audit.py <MOD_DIR> --json
 
-# 4. 沿报错堆栈查证原版源码调用契约
+# 5. 沿报错堆栈查证原版源码调用契约
 python <PLUGIN_DIR>/scripts/dst_graph.py search "<SymbolOrMethod>" --json
 ```
 
