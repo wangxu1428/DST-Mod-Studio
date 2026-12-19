@@ -67,4 +67,6 @@ python <PLUGIN_DIR>/scripts/dst_graph.py search "<SymbolOrMethod>" --json
 
 ## 按需参考
 
+- 遇到密集基地掉帧、人物跳步或切换刷新率后卡顿时，参考[帧时间实测与排查指南](../../docs/DST_FRAME_PACING.md)。对照[离线观测数据](../../runs/dst_frame_pacing_768736.json)区分主循环、交换、GPU 完成间隔和姿势重复。证据不足时保留 UNKNOWN。
+
 - P0/P1/P2 审查清单、分端测试矩阵、无头与客户端验证分层及性能热点排查顺序：读取 [references/qa-profiling-review-matrix.md](references/qa-profiling-review-matrix.md)。

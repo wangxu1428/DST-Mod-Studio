@@ -54,6 +54,10 @@ python -m pip install -r requirements.txt
 
 独立审查记录（本地 `runs/wave3_1_eval/astra_examiner_verdict.md`）给出 `CONDITIONAL_PASS`：功能、服务端 RPC、17/17 prefab smoke 与可观察的 BuffHud netvar 跳变有证据支持，但账本 `feature_fill.metrics.slots_retried: 0` 与 `local_retry_triggers: 1` 及第 5 次 `server_local_retry` 调用存在未解释的不一致，因此不能据此宣称无条件 PASS。
 
+## 大基地掉帧与人物顿挫
+
+[帧时间实测与排查指南](./docs/DST_FRAME_PACING.md) 收录 10 轮密集基地、3 种走位帧率和 5 组线程调度对照。用 [离线数据](./runs/dst_frame_pacing_768736.json) 复算 1% Low，检查均帧掩盖的长帧，再单独核对人物与绘制节奏。只需 Python 标准库。
+
 ## 内容一览
 
 <details>

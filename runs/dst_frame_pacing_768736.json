@@ -1,0 +1,325 @@
+{
+  "schema": 1,
+  "game_build": "768736",
+  "source": "HyperSmooth",
+  "scope": "local_loopback",
+  "density_setup": {
+    "resolution": [1893, 1064],
+    "target_fps": 240,
+    "clarity_grade": 3,
+    "warmup_seconds": 10,
+    "window_seconds": {
+      "2": 10,
+      "3": 10,
+      "4": 10,
+      "6": 24,
+      "7": 10,
+      "all": 64
+    },
+    "clock_order": [
+      "main",
+      "swap",
+      "gpuComplete"
+    ],
+    "strict_tail_us_lt": 5000,
+    "view_order": [
+      "2",
+      "4",
+      "3",
+      "7",
+      "6"
+    ],
+    "rotating_view": "6"
+  },
+  "density": [
+    {
+      "id": "cohcwdstockb",
+      "client": "sky145a",
+      "structures": 383,
+      "spawned": 827,
+      "server": "stock_30_30",
+      "windows": {
+        "2": {"frames": 2400, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.93, 239.93, 239.92], "low_fps": [233.05, 220.26, 195.95], "p99_ms": [4.17, 4.464, 4.951], "peak_ms": [4.935, 4.903, 5.479], "tail_mean_us": [4290.966667, 4540.158333, 5103.274667], "strict": false},
+        "3": {"frames": 2397, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.67, 239.66, 239.66], "low_fps": [211.15, 203.94, 190.78], "p99_ms": [4.188, 4.468, 4.922], "peak_ms": [6.532, 6.882, 6.795], "tail_mean_us": [4735.895833, 4903.408333, 5241.685333], "strict": false},
+        "4": {"frames": 2399, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.98, 239.99, 239.99], "low_fps": [238.26, 216.28, 188.68], "p99_ms": [4.168, 4.573, 5.085], "peak_ms": [4.511, 4.755, 6.048], "tail_mean_us": [4197.020833, 4623.566667, 5300.053333], "strict": false},
+        "6": {"frames": 5747, "tail_frames": 58, "network_over_1ms": 1, "avg_fps": [239.45, 239.45, 239.45], "low_fps": [196.85, 192.44, 177.46], "p99_ms": [4.241, 4.426, 5.093], "peak_ms": [8.111, 8.109, 8.376], "tail_mean_us": [5080.017241, 5196.439655, 5635.177931], "strict": false},
+        "7": {"frames": 2399, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.87, 239.87, 239.87], "low_fps": [227.57, 215.33, 198.32], "p99_ms": [4.169, 4.459, 4.872], "peak_ms": [5.626, 5.713, 5.5], "tail_mean_us": [4394.166667, 4644.129167, 5042.346667], "strict": false},
+        "all": {"frames": 15342, "tail_frames": 154, "network_over_1ms": 1, "avg_fps": [239.71, 239.71, 239.71], "low_fps": [214.3, 204.13, 186.33], "p99_ms": [4.188, 4.495, 5.011], "peak_ms": [8.111, 8.109, 8.376], "tail_mean_us": [4666.322727, 4898.950649, 5366.68426], "strict": false}
+      },
+      "status": "FAIL"
+    },
+    {
+      "id": "cohcwd30a",
+      "client": "sky145a",
+      "structures": 383,
+      "spawned": 827,
+      "server": "hc_30_30",
+      "windows": {
+        "2": {"frames": 2400, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.95, 239.95, 239.94], "low_fps": [235.38, 224.57, 202.96], "p99_ms": [4.187, 4.391, 4.827], "peak_ms": [4.653, 4.786, 5.181], "tail_mean_us": [4248.508333, 4452.9125, 4926.976], "strict": true},
+        "3": {"frames": 2400, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.91, 239.9, 239.9], "low_fps": [231.26, 220.04, 200.86], "p99_ms": [4.187, 4.433, 4.828], "peak_ms": [5.28, 5.383, 5.436], "tail_mean_us": [4324.05, 4544.6625, 4978.474667], "strict": true},
+        "4": {"frames": 2399, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.98, 239.98, 239.99], "low_fps": [237.48, 216.54, 197.05], "p99_ms": [4.169, 4.554, 5.006], "peak_ms": [4.349, 4.747, 5.443], "tail_mean_us": [4210.908333, 4618.175, 5074.858667], "strict": false},
+        "6": {"frames": 5737, "tail_frames": 58, "network_over_1ms": 2, "avg_fps": [239.04, 239.04, 239.03], "low_fps": [177.28, 175.5, 169.36], "p99_ms": [4.422, 4.501, 4.978], "peak_ms": [10.897, 11.06, 10.434], "tail_mean_us": [5640.651724, 5698.056897, 5904.595862], "strict": false},
+        "7": {"frames": 2396, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.69, 239.69, 239.68], "low_fps": [213.64, 205.57, 188.48], "p99_ms": [4.236, 4.431, 4.955], "peak_ms": [6.854, 7.755, 7.118], "tail_mean_us": [4680.85, 4864.408333, 5305.642667], "strict": false},
+        "all": {"frames": 15332, "tail_frames": 154, "network_over_1ms": 2, "avg_fps": [239.56, 239.56, 239.56], "low_fps": [204.65, 198.1, 185.04], "p99_ms": [4.253, 4.493, 4.949], "peak_ms": [10.897, 11.06, 10.434], "tail_mean_us": [4886.301299, 5047.982468, 5404.113455], "strict": false}
+      },
+      "status": "FAIL"
+    },
+    {
+      "id": "cohcwd6030a",
+      "client": "sky145a",
+      "structures": 383,
+      "spawned": 827,
+      "server": "hc_60_30",
+      "windows": {
+        "2": {"frames": 2391, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.11, 239.12, 239.11], "low_fps": [176.13, 172.11, 163.58], "p99_ms": [4.238, 4.517, 5.18], "peak_ms": [10.926, 10.924, 9.539], "tail_mean_us": [5677.508333, 5810.270833, 6113.194667], "strict": false},
+        "3": {"frames": 2399, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.93, 239.92, 239.93], "low_fps": [233.26, 223.34, 199.28], "p99_ms": [4.18, 4.388, 4.825], "peak_ms": [5.543, 5.619, 5.284], "tail_mean_us": [4287.029167, 4477.533333, 5017.984], "strict": false},
+        "4": {"frames": 2400, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.98, 239.98, 239.99], "low_fps": [238.07, 219.88, 194.13], "p99_ms": [4.168, 4.49, 5.051], "peak_ms": [4.731, 4.952, 5.932], "tail_mean_us": [4200.516667, 4547.941667, 5151.189333], "strict": false},
+        "6": {"frames": 5756, "tail_frames": 58, "network_over_1ms": 0, "avg_fps": [239.83, 239.83, 239.83], "low_fps": [226.04, 220.61, 195.06], "p99_ms": [4.232, 4.366, 4.933], "peak_ms": [5.673, 5.842, 5.814], "tail_mean_us": [4423.937931, 4532.913793, 5126.708966], "strict": false},
+        "7": {"frames": 2399, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.9, 239.9, 239.9], "low_fps": [230.74, 224.05, 188.3], "p99_ms": [4.18, 4.353, 5.082], "peak_ms": [5.312, 5.45, 5.75], "tail_mean_us": [4333.833333, 4463.2625, 5310.762667], "strict": false},
+        "all": {"frames": 15345, "tail_frames": 154, "network_over_1ms": 0, "avg_fps": [239.77, 239.77, 239.77], "low_fps": [219.4, 210.87, 187.94], "p99_ms": [4.2, 4.42, 5.011], "peak_ms": [10.926, 10.924, 9.539], "tail_mean_us": [4557.896753, 4742.231818, 5320.890182], "strict": false}
+      },
+      "status": "FAIL"
+    },
+    {
+      "id": "cohcwd6030b",
+      "client": "sky145a",
+      "structures": 383,
+      "spawned": 827,
+      "server": "hc_60_30",
+      "windows": {
+        "2": {"frames": 2400, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.97, 239.97, 239.98], "low_fps": [236.93, 224.68, 198.99], "p99_ms": [4.174, 4.395, 4.873], "peak_ms": [4.709, 4.82, 5.258], "tail_mean_us": [4220.695833, 4450.8625, 5025.322667], "strict": false},
+        "3": {"frames": 2400, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.95, 239.95, 239.95], "low_fps": [235.68, 222.14, 187.84], "p99_ms": [4.178, 4.441, 5.191], "peak_ms": [4.406, 4.682, 5.504], "tail_mean_us": [4243.095833, 4501.7625, 5323.648], "strict": false},
+        "4": {"frames": 2394, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.39, 239.39, 239.38], "low_fps": [191.64, 185.5, 176.73], "p99_ms": [4.211, 4.567, 4.894], "peak_ms": [9.602, 9.602, 8.924], "tail_mean_us": [5218.191667, 5390.891667, 5658.197333], "strict": false},
+        "6": {"frames": 5749, "tail_frames": 58, "network_over_1ms": 0, "avg_fps": [239.52, 239.52, 239.51], "low_fps": [205.28, 201.53, 188.59], "p99_ms": [4.354, 4.452, 4.956], "peak_ms": [8.732, 8.737, 9.474], "tail_mean_us": [4871.427586, 4961.981034, 5302.625103], "strict": false},
+        "7": {"frames": 2398, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.85, 239.85, 239.88], "low_fps": [226.46, 218.9, 187.83], "p99_ms": [4.193, 4.378, 5.047], "peak_ms": [5.64, 5.841, 6.041], "tail_mean_us": [4415.8875, 4568.4, 5324.074667], "strict": false},
+        "all": {"frames": 15341, "tail_frames": 154, "network_over_1ms": 0, "avg_fps": [239.69, 239.69, 239.69], "low_fps": [213.75, 206.64, 187.18], "p99_ms": [4.226, 4.46, 4.991], "peak_ms": [9.602, 9.602, 9.474], "tail_mean_us": [4678.430519, 4839.408442, 5342.487273], "strict": false}
+      },
+      "status": "FAIL"
+    },
+    {
+      "id": "cohcwd146a",
+      "client": "sky146a",
+      "structures": 383,
+      "spawned": 827,
+      "server": "hc_60_30",
+      "windows": {
+        "2": {"frames": 2396, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.61, 239.6, 239.61], "low_fps": [206.48, 200.27, 182.12], "p99_ms": [4.205, 4.39, 4.861], "peak_ms": [10.128, 10.112, 9.833], "tail_mean_us": [4843.058333, 4993.1375, 5490.986667], "strict": false},
+        "3": {"frames": 2400, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.93, 239.93, 239.93], "low_fps": [233.41, 221.69, 202.26], "p99_ms": [4.169, 4.41, 4.801], "peak_ms": [4.971, 5.123, 5.178], "tail_mean_us": [4284.333333, 4510.7125, 4944.213333], "strict": true},
+        "4": {"frames": 2395, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.55, 239.55, 239.55], "low_fps": [201.94, 191.84, 177.89], "p99_ms": [4.169, 4.518, 4.989], "peak_ms": [12.881, 12.879, 11.085], "tail_mean_us": [4951.85, 5212.704167, 5621.589333], "strict": false},
+        "6": {"frames": 5752, "tail_frames": 58, "network_over_1ms": 0, "avg_fps": [239.66, 239.66, 239.66], "low_fps": [213.3, 210.37, 190.8], "p99_ms": [4.287, 4.393, 4.919], "peak_ms": [8.004, 8.118, 8.132], "tail_mean_us": [4688.268966, 4753.489655, 5241.132138], "strict": false},
+        "7": {"frames": 2398, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.87, 239.87, 239.88], "low_fps": [228.02, 218.12, 198.51], "p99_ms": [4.172, 4.363, 4.834], "peak_ms": [5.812, 5.958, 5.538], "tail_mean_us": [4385.583333, 4584.6625, 5037.482667], "strict": false},
+        "all": {"frames": 15341, "tail_frames": 154, "network_over_1ms": 0, "avg_fps": [239.71, 239.71, 239.71], "low_fps": [214.73, 207.58, 189.65], "p99_ms": [4.211, 4.428, 4.905], "peak_ms": [12.881, 12.879, 11.085], "tail_mean_us": [4657.048701, 4817.525974, 5272.755532], "strict": false}
+      },
+      "status": "FAIL"
+    },
+    {
+      "id": "cohcwd146b",
+      "client": "sky146a",
+      "structures": 383,
+      "spawned": 827,
+      "server": "hc_60_30",
+      "windows": {
+        "2": {"frames": 2400, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.98, 239.98, 239.98], "low_fps": [237.6, 225.57, 198.34], "p99_ms": [4.168, 4.378, 4.851], "peak_ms": [4.343, 4.578, 5.528], "tail_mean_us": [4208.804167, 4433.208333, 5041.877333], "strict": false},
+        "3": {"frames": 2399, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.91, 239.91, 239.91], "low_fps": [231.48, 219.15, 196.55], "p99_ms": [4.177, 4.455, 4.838], "peak_ms": [5.853, 5.851, 7.302], "tail_mean_us": [4319.983333, 4563.066667, 5087.701333], "strict": false},
+        "4": {"frames": 2395, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.53, 239.53, 239.52], "low_fps": [200.64, 191.47, 183.77], "p99_ms": [4.169, 4.566, 4.803], "peak_ms": [7.19, 7.657, 7.698], "tail_mean_us": [4984.05, 5222.866667, 5441.706667], "strict": false},
+        "6": {"frames": 5757, "tail_frames": 58, "network_over_1ms": 0, "avg_fps": [239.84, 239.84, 239.84], "low_fps": [226.21, 219.33, 193.6], "p99_ms": [4.214, 4.373, 4.93], "peak_ms": [5.336, 5.69, 6.029], "tail_mean_us": [4420.631034, 4559.368966, 5165.320828], "strict": false},
+        "7": {"frames": 2399, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.94, 239.94, 239.93], "low_fps": [233.71, 221.94, 192.14], "p99_ms": [4.171, 4.398, 5.023], "peak_ms": [5.202, 5.305, 5.718], "tail_mean_us": [4278.854167, 4505.620833, 5204.522667], "strict": false},
+        "all": {"frames": 15350, "tail_frames": 154, "network_over_1ms": 0, "avg_fps": [239.84, 239.84, 239.84], "low_fps": [225.12, 213.68, 192.44], "p99_ms": [4.185, 4.468, 4.899], "peak_ms": [7.19, 7.657, 7.698], "tail_mean_us": [4442.09026, 4679.832468, 5196.38774], "strict": false}
+      },
+      "status": "FAIL"
+    },
+    {
+      "id": "cohcwd147a",
+      "client": "sky147a",
+      "structures": 383,
+      "spawned": 827,
+      "server": "hc_60_30",
+      "windows": {
+        "2": {"frames": 2390, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.07, 239.06, 239.07], "low_fps": [174.07, 172.28, 168.93], "p99_ms": [4.276, 4.476, 4.831], "peak_ms": [8.347, 8.349, 8.331], "tail_mean_us": [5744.6875, 5804.545833, 5919.616], "strict": false},
+        "3": {"frames": 2399, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.93, 239.93, 239.93], "low_fps": [233.67, 218.99, 203.78], "p99_ms": [4.169, 4.471, 4.742], "peak_ms": [4.992, 5.138, 5.606], "tail_mean_us": [4279.4625, 4566.383333, 4907.136], "strict": true},
+        "4": {"frames": 2395, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.47, 239.48, 239.48], "low_fps": [196.88, 187.71, 179.71], "p99_ms": [4.179, 4.633, 4.93], "peak_ms": [8.326, 8.612, 7.981], "tail_mean_us": [5079.220833, 5327.358333, 5564.501333], "strict": false},
+        "6": {"frames": 5752, "tail_frames": 58, "network_over_1ms": 0, "avg_fps": [239.69, 239.68, 239.69], "low_fps": [213.19, 207.14, 189.07], "p99_ms": [4.226, 4.418, 4.916], "peak_ms": [10.364, 11.021, 11.442], "tail_mean_us": [4690.610345, 4827.613793, 5289.030621], "strict": false},
+        "7": {"frames": 2400, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [239.94, 239.94, 239.94], "low_fps": [234.24, 220.82, 197.43], "p99_ms": [4.168, 4.412, 4.851], "peak_ms": [5.077, 5.214, 5.463], "tail_mean_us": [4269.208333, 4528.504167, 5065.130667], "strict": false},
+        "all": {"frames": 15336, "tail_frames": 154, "network_over_1ms": 0, "avg_fps": [239.63, 239.63, 239.63], "low_fps": [208.63, 199.54, 187.03], "p99_ms": [4.197, 4.502, 4.876], "peak_ms": [10.364, 11.021, 11.442], "tail_mean_us": [4793.07987, 5011.586364, 5346.782753], "strict": false}
+      },
+      "status": "FAIL"
+    },
+    {
+      "id": "cohcwdhstocka",
+      "client": "sky146a",
+      "structures": 743,
+      "spawned": 1578,
+      "server": "stock_30_30",
+      "windows": {
+        "2": {"frames": 2114, "tail_frames": 22, "network_over_1ms": 0, "avg_fps": [211.32, 211.32, 211.32], "low_fps": [142.89, 142.77, 141.49], "p99_ms": [5.72, 5.8, 5.964], "peak_ms": [14.039, 14.034, 13.317], "tail_mean_us": [6998.172727, 7004.109091, 7067.554909], "strict": false},
+        "3": {"frames": 2185, "tail_frames": 22, "network_over_1ms": 0, "avg_fps": [218.5, 218.5, 218.49], "low_fps": [177.68, 177.97, 167.42], "p99_ms": [5.44, 5.44, 5.779], "peak_ms": [6.771, 6.763, 7.102], "tail_mean_us": [5628.190909, 5618.913636, 5973.038545], "strict": false},
+        "4": {"frames": 2301, "tail_frames": 24, "network_over_1ms": 0, "avg_fps": [230.19, 230.19, 230.19], "low_fps": [183.79, 182.61, 171.94], "p99_ms": [5.194, 5.216, 5.515], "peak_ms": [6.966, 6.964, 7.288], "tail_mean_us": [5441.079167, 5476.15, 5815.850667], "strict": false},
+        "6": {"frames": 4532, "tail_frames": 46, "network_over_1ms": 0, "avg_fps": [188.85, 188.85, 188.85], "low_fps": [149.03, 149.25, 142.3], "p99_ms": [6.363, 6.356, 6.744], "peak_ms": [8.22, 8.219, 7.856], "tail_mean_us": [6709.93913, 6700.28913, 7027.400348], "strict": false},
+        "7": {"frames": 2112, "tail_frames": 22, "network_over_1ms": 0, "avg_fps": [211.13, 211.13, 211.12], "low_fps": [152.5, 152.46, 147.94], "p99_ms": [5.81, 5.809, 5.943], "peak_ms": [9.808, 10.218, 8.973], "tail_mean_us": [6557.345455, 6559.140909, 6759.610182], "strict": false},
+        "all": {"frames": 13244, "tail_frames": 133, "network_over_1ms": 0, "avg_fps": [206.93, 206.93, 206.93], "low_fps": [150.34, 150.47, 143.61], "p99_ms": [6.192, 6.187, 6.513], "peak_ms": [14.039, 14.034, 13.317], "tail_mean_us": [6651.530827, 6645.825564, 6963.40788], "strict": false}
+      },
+      "status": "FAIL"
+    },
+    {
+      "id": "cohcwdh30a",
+      "client": "sky146a",
+      "structures": 743,
+      "spawned": 1578,
+      "server": "hc_30_30",
+      "windows": {
+        "2": {"frames": 2050, "tail_frames": 21, "network_over_1ms": 2, "avg_fps": [204.98, 204.98, 205], "low_fps": [133.31, 133.35, 130.61], "p99_ms": [5.781, 5.807, 6.087], "peak_ms": [19.118, 19.119, 16.369], "tail_mean_us": [7501.190476, 7498.857143, 7656.252952], "strict": false},
+        "3": {"frames": 2126, "tail_frames": 22, "network_over_1ms": 0, "avg_fps": [212.62, 212.62, 212.64], "low_fps": [157.48, 157.47, 154.5], "p99_ms": [5.688, 5.688, 5.865], "peak_ms": [9.419, 9.83, 9.929], "tail_mean_us": [6350.081818, 6350.3, 6472.378182], "strict": false},
+        "4": {"frames": 2275, "tail_frames": 23, "network_over_1ms": 0, "avg_fps": [227.55, 227.55, 227.53], "low_fps": [175.1, 175.15, 165.51], "p99_ms": [5.418, 5.384, 5.64], "peak_ms": [7.447, 7.438, 7.868], "tail_mean_us": [5711.108696, 5709.426087, 6042.000696], "strict": false},
+        "6": {"frames": 4417, "tail_frames": 45, "network_over_1ms": 0, "avg_fps": [184.04, 184.04, 184.04], "low_fps": [146.36, 146.31, 139.72], "p99_ms": [6.531, 6.519, 6.921], "peak_ms": [8.073, 8.073, 8.563], "tail_mean_us": [6832.522222, 6834.771111, 7157.304889], "strict": false},
+        "7": {"frames": 2044, "tail_frames": 21, "network_over_1ms": 1, "avg_fps": [204.41, 204.41, 204.41], "low_fps": [154.83, 154.6, 152.81], "p99_ms": [6.039, 6.04, 6.171], "peak_ms": [7.448, 7.479, 7.646], "tail_mean_us": [6458.490476, 6468.480952, 6544.091429], "strict": false},
+        "all": {"frames": 12912, "tail_frames": 130, "network_over_1ms": 3, "avg_fps": [201.76, 201.76, 201.76], "low_fps": [145.51, 145.48, 139.59], "p99_ms": [6.335, 6.337, 6.679], "peak_ms": [19.118, 19.119, 16.369], "tail_mean_us": [6872.364615, 6873.563846, 7163.951262], "strict": false}
+      },
+      "status": "FAIL"
+    },
+    {
+      "id": "cohcwdh60a",
+      "client": "sky146a",
+      "structures": 743,
+      "spawned": 1578,
+      "server": "hc_60_30",
+      "windows": {
+        "2": {"frames": 2043, "tail_frames": 21, "network_over_1ms": 0, "avg_fps": [204.24, 204.24, 204.25], "low_fps": [168.51, 168.92, 161.53], "p99_ms": [5.752, 5.749, 5.939], "peak_ms": [6.393, 6.393, 6.747], "tail_mean_us": [5934.404762, 5919.914286, 6190.665143], "strict": false},
+        "3": {"frames": 2104, "tail_frames": 22, "network_over_1ms": 0, "avg_fps": [210.4, 210.4, 210.41], "low_fps": [165.85, 166.23, 158.97], "p99_ms": [5.669, 5.66, 5.902], "peak_ms": [7.333, 7.323, 7.222], "tail_mean_us": [6029.431818, 6015.813636, 6290.664727], "strict": false},
+        "4": {"frames": 2226, "tail_frames": 23, "network_over_1ms": 2, "avg_fps": [222.64, 222.64, 222.62], "low_fps": [148.7, 148.76, 148.21], "p99_ms": [5.695, 5.675, 5.752], "peak_ms": [13.616, 13.62, 12.994], "tail_mean_us": [6724.947826, 6722.291304, 6747.269565], "strict": false},
+        "6": {"frames": 4402, "tail_frames": 45, "network_over_1ms": 0, "avg_fps": [183.42, 183.42, 183.42], "low_fps": [151.31, 151.92, 142.42], "p99_ms": [6.387, 6.375, 6.814], "peak_ms": [7.989, 7.296, 7.613], "tail_mean_us": [6608.951111, 6582.437778, 7021.545244], "strict": false},
+        "7": {"frames": 2021, "tail_frames": 21, "network_over_1ms": 0, "avg_fps": [202.08, 202.08, 202.08], "low_fps": [154.66, 155.03, 149.91], "p99_ms": [5.923, 5.915, 6.267], "peak_ms": [7.351, 7.348, 7.354], "tail_mean_us": [6465.619048, 6450.438095, 6670.482286], "strict": false},
+        "all": {"frames": 12796, "tail_frames": 128, "network_over_1ms": 2, "avg_fps": [199.93, 199.93, 199.93], "low_fps": [151.71, 152.07, 143.99], "p99_ms": [6.225, 6.224, 6.62], "peak_ms": [13.616, 13.62, 12.994], "tail_mean_us": [6591.415625, 6575.897656, 6944.712], "strict": false}
+      },
+      "status": "FAIL"
+    }
+  ],
+  "motion_setup": {
+    "resolution": [1280, 720],
+    "client": "sky157a",
+    "strict_peak_ms_lt": 10
+  },
+  "motion": [
+    {
+      "id": "gait157c",
+      "target_fps": 144,
+      "samples": 2159,
+      "actor_peak_ms": 7.3704,
+      "draw_peak_ms": 10.8648,
+      "turns": 17,
+      "carried": 17,
+      "unchanged": 0,
+      "strict": false
+    },
+    {
+      "id": "gait157b",
+      "target_fps": 165,
+      "samples": 2475,
+      "actor_peak_ms": 6.3432,
+      "draw_peak_ms": 8.5277,
+      "turns": 17,
+      "carried": 17,
+      "unchanged": 0,
+      "strict": true
+    },
+    {
+      "id": "gait157p",
+      "target_fps": 240,
+      "samples": 3597,
+      "actor_peak_ms": 10.2306,
+      "draw_peak_ms": 10.3482,
+      "turns": 17,
+      "carried": 17,
+      "unchanged": 0,
+      "strict": false
+    }
+  ],
+  "affinity_pairs": [
+    {
+      "a": "gait160ua",
+      "b": "gait161ua",
+      "a_build": "sky160t",
+      "b_build": "sky161t",
+      "hz": 144,
+      "start": "warm",
+      "actor_peak_delta_ms": -1.053,
+      "draw_peak_delta_ms": -1.4327,
+      "both_passed": true
+    },
+    {
+      "a": "gait160ub",
+      "b": "gait161ub",
+      "a_build": "sky160t",
+      "b_build": "sky161t",
+      "hz": 144,
+      "start": "warm",
+      "actor_peak_delta_ms": -1.4045,
+      "draw_peak_delta_ms": -0.2973,
+      "both_passed": true
+    },
+    {
+      "a": "gait160uc",
+      "b": "gait161uc",
+      "a_build": "sky160t",
+      "b_build": "sky161t",
+      "hz": 240,
+      "start": "warm",
+      "actor_peak_delta_ms": 0.0706,
+      "draw_peak_delta_ms": 0.3366,
+      "both_passed": true
+    },
+    {
+      "a": "gait160ud",
+      "b": "gait161ud",
+      "a_build": "sky160t",
+      "b_build": "sky161t",
+      "hz": 240,
+      "start": "warm",
+      "actor_peak_delta_ms": 1.1867,
+      "draw_peak_delta_ms": 0.848,
+      "both_passed": true
+    },
+    {
+      "a": "gait160ue",
+      "b": "gait161ue",
+      "a_build": "sky160t",
+      "b_build": "sky161t",
+      "hz": 144,
+      "start": "cold",
+      "actor_peak_delta_ms": 6.0103,
+      "draw_peak_delta_ms": 6.0515,
+      "both_passed": false
+    }
+  ],
+  "excluded": [
+    {
+      "id": "gait162lb",
+      "client": "sky162t",
+      "target_fps": 144,
+      "parent_samples": 29336,
+      "actor_streams": 1,
+      "skeleton_streams": 1,
+      "status": "UNKNOWN",
+      "reason": "insufficient_parent_samples"
+    },
+    {
+      "id": "gait162le",
+      "client": "sky162t",
+      "target_fps": 240,
+      "parent_samples": 41146,
+      "actor_streams": 1,
+      "skeleton_streams": 4,
+      "status": "UNKNOWN",
+      "reason": "skeleton_ownership_unresolved"
+    },
+    {
+      "id": "gait162lf",
+      "client": "sky162t",
+      "target_fps": 240,
+      "parent_samples": 40629,
+      "actor_streams": 1,
+      "skeleton_streams": 4,
+      "status": "UNKNOWN",
+      "reason": "skeleton_ownership_unresolved"
+    }
+  ]
+}
